@@ -68,7 +68,8 @@
     	+ [3.4.9 List of Bank Names - Brazil Withdraw](#349-----)
     	+ [3.4.10 List of Bank Names - Indonesia Withdraw](#3410-----)
     	+ [3.4.11 List of Bank Names - Bangladesh Withdraw](#3411-----)
-
+    	+ [3.4.12 List of Bank Names - Malaysia Withdraw](#3412-----)
+     + 
 ### <span id="1-----">1 Overview</span>
 
 #### <span id="11-----">1.1 API Usage</span>
@@ -1554,3 +1555,45 @@ The standard name is the abbreviation of the bank in English. Please refer to th
 |Sonali Bank|
 |UPay|
 |YOLO digital banking|
+
+##### <span id="3412-----">3.4.12 List of Bank Names - Malaysia Withdraw</span>
+| Standard name   |  Full name   |
+| ---- | ---- |
+|SUMITOMO|SUMITOMO MITSUI CORPORATION Bank|
+|MBSB|MBSB Bank|
+|FINEXUS|FINEXUS CARDS Bank|
+|MUOB|UOB|
+|BIMB|Bank Islam Malaysia|
+|MJPMORGAN|J.P. MORGAN CHASE Bank|
+|MBOC|OF CHINA Bank|
+|RAKYAT|KERJASAMA RAKYAT MALAYSIA Bank|
+|AGRO|AGRO|
+|MHSBC|HSBC|
+|MCITI|CITI Bank|
+|BI|ISLAM Bank|
+|ICBC|INDUSTRIAL AND COMMERCIAL OF CHINA (ICBC) Bank|
+|PBE|Public Bank Berhad|
+|MSCB|STANDARD CHARTERED Bank|
+|MCB|MIZUHO CORPORATE Bank|
+|KFH|KUWAIT FINANCE HOUSE Bank|
+|MBNP|BNP PARIBAS MALAYSIA Bank|
+|MOCBC|OCBC|
+|BIGPAY|BIGPAY Bank|
+|BKK|BANGKOK Bank|
+|BMMB|Bank Muamalat|
+|AM|AmBank|
+|GX|GXbank|
+|MBOA|OF AMERICA Bank|
+|BSN|BSN|
+|BKRM|Bank Rakyat|
+|ALLIANCE|Alliance Bank Malaysia Berhad|
+|TNG|TOUCH N GO EWALLET Bank|
+|MUFGB|MUFG Bank|
+|MCCB|CHINA CONSTRUCTION (CCB) Bank|
+|RAJHI|AL-RAJHI Bank|
+|AFFIN|Affin Bank|
+|MHLB|Hong Leong Bank|
+|RHB|RHB Bank|
+|MCIMB|CIMB Bank|
+|MAY|Maybank|
+|RYT|RYT Bank|
