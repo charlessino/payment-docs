@@ -68,7 +68,8 @@
         + [3.4.9 银行名称列表-巴西代付](#349-----)
         + [3.4.10 银行名称列表-印度尼西亚代付](#3410-----)
         + [3.4.11 银行名称列表-孟加拉代付](#3411-----)
-
+        + [3.4.12 银行名称列表-马来西亚代付](#3412-----)
+        + 
 ### <span id="1-----">1 概要</span>
 
 #### <span id="11-----">1.1 接口用途</span>
@@ -1554,3 +1555,45 @@ Header：Content-Type: application/json;charset=utf-8
 |Sonali Bank|
 |UPay|
 |YOLO digital banking|
+
+##### <span id="3412-----">3.4.12 银行名称列表-马来西亚代付</span>
+| 标准名称   |  全称   |
+| ---- |  ---- |
+|SUMITOMO|SUMITOMO MITSUI CORPORATION Bank|
+|MBSB|MBSB Bank|
+|FINEXUS|FINEXUS CARDS Bank|
+|MUOB|UOB|
+|BIMB|Bank Islam Malaysia|
+|MJPMORGAN|J.P. MORGAN CHASE Bank|
+|MBOC|OF CHINA Bank|
+|RAKYAT|KERJASAMA RAKYAT MALAYSIA Bank|
+|AGRO|AGRO|
+|MHSBC|HSBC|
+|MCITI|CITI Bank|
+|BI|ISLAM Bank|
+|ICBC|INDUSTRIAL AND COMMERCIAL OF CHINA (ICBC) Bank|
+|PBE|Public Bank Berhad|
+|MSCB|STANDARD CHARTERED Bank|
+|MCB|MIZUHO CORPORATE Bank|
+|KFH|KUWAIT FINANCE HOUSE Bank|
+|MBNP|BNP PARIBAS MALAYSIA Bank|
+|MOCBC|OCBC|
+|BIGPAY|BIGPAY Bank|
+|BKK|BANGKOK Bank|
+|BMMB|Bank Muamalat|
+|AM|AmBank|
+|GX|GXbank|
+|MBOA|OF AMERICA Bank|
+|BSN|BSN|
+|BKRM|Bank Rakyat|
+|ALLIANCE|Alliance Bank Malaysia Berhad|
+|TNG|TOUCH N GO EWALLET Bank|
+|MUFGB|MUFG Bank|
+|MCCB|CHINA CONSTRUCTION (CCB) Bank|
+|RAJHI|AL-RAJHI Bank|
+|AFFIN|Affin Bank|
+|MHLB|Hong Leong Bank|
+|RHB|RHB Bank|
+|MCIMB|CIMB Bank|
+|MAY|Maybank|
+|RYT|RYT Bank|
