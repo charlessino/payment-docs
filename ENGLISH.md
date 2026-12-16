@@ -1379,7 +1379,7 @@ The standard name is the abbreviation of the bank in English. Please refer to th
 | EXIM	|    EXPORT-IMPORT BANK OF THAILAND   | 
 | GHB	|    THE GOVERNMENT HOUSING BANK   | 
 | ICBCB	|    ICBC BANK   | 
-| IBT	|    ISLAMIC BANK OF THAILAND   | 
+| ISBT	|    ISLAMIC BANK OF THAILAND   | 
 | LHB	|    LH BANK   | 
 | SMEDB	|    SME DEVELOPMENT BANK   | 
 | SCTB	|    STANDARD CHARTERED BANK (THAI) PUBLIC COMPANY LIMITED   | 
